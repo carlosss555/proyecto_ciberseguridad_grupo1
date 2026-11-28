@@ -11,6 +11,7 @@ contrasenas_prueba = [
     "clave123",
     "admin",
     "UnaClaveLarga-2026!"
+    "BlueTeam"
 ]
  
  

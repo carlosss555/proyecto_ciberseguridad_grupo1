@@ -16,3 +16,8 @@ Ether / IP / TCP 192.168.1.85:26099 > 52.162.33.24:ssh PA / Raw
 Ether / IP / TCP 52.162.33.24:ssh > 192.168.1.85:26099 PA / Raw
 Ether / IP / TCP 192.168.1.85:26099 > 52.162.33.24:ssh A
 Ether / IP / TCP 192.168.1.85:26099 > 52.162.33.24:ssh PA / Raw
+Ether / IP / ICMP 192.168.40.6 > 52.162.33.24 echo-request 0 / Raw
+Ether / IP / ICMP 192.168.40.6 > 52.162.33.24 echo-request 0 / Raw
+Ether / IP / ICMP 192.168.40.6 > 52.162.33.24 echo-request 0 / Raw
+Ether / IP / ICMP 192.168.40.6 > 52.162.33.24 echo-request 0 / Raw
+Ether / IP / ICMP 192.168.40.8 > 52.162.33.24 echo-request 0 / Raw

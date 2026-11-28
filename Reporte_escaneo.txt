@@ -5,19 +5,21 @@ Objetivo: 52.162.33.24
 Resumen de puertos abiertos:
 
 Escaneo Basico(-sS)
-Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-02 16:49 -0600
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-27 21:59 -0600
 Nmap scan report for 52.162.33.24
-Host is up (0.11s latency).
+Host is up (0.090s latency).
 Not shown: 999 filtered tcp ports (no-response)
 PORT   STATE SERVICE
 22/tcp open  ssh
 
-Nmap done: 1 IP address (1 host up) scanned in 11.67 seconds
+Nmap done: 1 IP address (1 host up) scanned in 12.42 seconds
 
 
-Escaneo Avanzado(-A -sV -Pn -T1)Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-02 16:49 -0600
+Escaneo Avanzado(-A -sV -Pn -T1)Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-27 21:59 -0600
+Stats: 0:00:18 elapsed; 0 hosts completed (1 up), 1 undergoing Traceroute
+Traceroute Timing: About 93.55% done; ETC: 21:59 (0:00:00 remaining)
 Nmap scan report for 52.162.33.24
-Host is up (0.17s latency).
+Host is up (0.089s latency).
 Not shown: 999 filtered tcp ports (no-response)
 PORT   STATE SERVICE VERSION
 22/tcp open  ssh     OpenSSH 9.6p1 Ubuntu 3ubuntu13.19 (Ubuntu Linux; protocol 2.0)
@@ -25,25 +27,38 @@ PORT   STATE SERVICE VERSION
 |   256 04:ce:65:71:60:38:b2:2d:d8:a6:55:f7:03:97:f9:01 (ECDSA)
 |_  256 f5:0b:c3:6d:fd:0b:ea:16:42:9d:8a:51:25:1e:47:4b (ED25519)
 Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
-OS fingerprint not ideal because: Missing a closed TCP port so results incomplete
-No OS matches for host
-Network Distance: 25 hops
+Device type: general purpose
+Running (JUST GUESSING): Linux 4.X (85%)
+OS CPE: cpe:/o:linux:linux_kernel:4
+Aggressive OS guesses: Linux 4.19 - 5.15 (85%)
+No exact OS matches for host (test conditions non-ideal).
 Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
 
 TRACEROUTE (using port 22/tcp)
-HOP RTT       ADDRESS
-1   43.00 ms  192.168.1.1
-2   10.00 ms  100.80.0.1
-3   ... 6
-7   102.00 ms be20.ibr01.fll30.ntwk.msn.net (104.44.22.131)
-8   102.00 ms be8.ibr01.atl31.ntwk.msn.net (104.44.16.47)
-9   104.00 ms be3.owr02.atl31.ntwk.msn.net (51.10.3.244)
-10  103.00 ms be8.owr01.fty01.ntwk.msn.net (51.10.36.155)
-11  635.00 ms be5.owr01.bna31.ntwk.msn.net (51.10.36.107)
-12  435.00 ms be4.owr01.chi10.ntwk.msn.net (51.10.2.104)
-13  ... 24
-25  102.00 ms 52.162.33.24
+HOP RTT      ADDRESS
+1   5.00 ms  mygateway.home.lla.com (192.168.40.1)
+2   18.00 ms 100.127.128.1
+3   19.00 ms 172.16.21.49
+4   21.00 ms 172.16.5.38
+5   23.00 ms 172.16.20.162
+6   21.00 ms ip254-241-15-186.ct.co.cr (186.15.241.254)
+7   26.00 ms 172.16.5.30
+8   28.00 ms 172.16.7.201
+9   31.00 ms 190.242.174.36
+10  55.00 ms ae3.brx-mx2020-2.boca-raton.fl.usa.libertynetworks.com (69.79.100.168)
+11  55.00 ms ae1-brx-mx2020-1.boca-raton.fl.usa.libertynetworks.com (69.79.100.4)
+12  90.00 ms 59.101-79-69.rev.cwnetworks.com (69.79.101.59)
+13  61.00 ms ae24-0.ear02.fll30.ntwk.msn.net (104.44.49.82)
+14  91.00 ms be20.ibr02.fll30.ntwk.msn.net (104.44.22.139)
+15  95.00 ms be8.ibr01.atl31.ntwk.msn.net (104.44.16.47)
+16  82.00 ms be3.owr01.atl31.ntwk.msn.net (51.10.3.248)
+17  91.00 ms be4.owr02.fty01.ntwk.msn.net (51.10.36.209)
+18  90.00 ms be5.owr02.bna31.ntwk.msn.net (51.10.36.99)
+19  88.00 ms be4.owr02.chi10.ntwk.msn.net (51.10.2.96)
+20  81.00 ms be8.owr02.ch4.ntwk.msn.net (51.10.20.87)
+21  87.00 ms be1010.rwa02.ch4.ntwk.msn.net (104.44.51.210)
+22  ... 30
 
 OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
-Nmap done: 1 IP address (1 host up) scanned in 1251.37 seconds
+Nmap done: 1 IP address (1 host up) scanned in 28.70 seconds
 
